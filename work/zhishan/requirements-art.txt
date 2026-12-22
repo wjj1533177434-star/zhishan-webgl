@@ -1,0 +1,7 @@
+# Optional for regenerating assets and QA. Use Python 3.12.
+Pillow==13.0.0
+numpy==2.3.5
+scipy==1.18.1
+fonttools==4.69.1
+brotli==1.2.1
+imageio-ffmpeg==0.8.2

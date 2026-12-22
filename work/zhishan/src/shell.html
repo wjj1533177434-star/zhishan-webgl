@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#101b19">
+<title>织山 · 苏州缂丝织造技艺</title>
+<style>
+@font-face{font-family:Shan;src:url(data:font/woff2;base64,@@FONT@@) format('woff2');font-weight:200 900;font-display:swap}
+@@CSS@@
+</style>
+</head>
+<body class="cover">
+<main id="stage" aria-label="织山，左侧后退，右侧前进，中间暂停或继续">
+<div id="plates"><img id="under" alt=""><img id="over" alt=""></div>
+<canvas id="world"></canvas>
+<div id="light"></div>
+<div id="caption">
+<div id="veil"></div>
+<div id="intro"><div class="captionline">苏州缂丝织造技艺</div>
+<h1><img src="data:image/webp;base64,@@TITLE@@" alt="织山"><img id="mark" src="data:image/webp;base64,@@SEAL@@" alt="缂丝"></h1>
+<div id="ask">一座红亭，如何织进青山？</div></div>
+<section id="verse"><div id="sig" class="captionline"></div><h2 id="title"></h2><div id="words"></div></section>
+</div>
+</main>
+<div id="chrome">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden"><defs>
+<linearGradient id="cinnabar" x2="0" y2="1"><stop stop-color="#6c2116"/><stop offset=".19" stop-color="#b44527"/><stop offset=".5" stop-color="#922e1e"/><stop offset=".86" stop-color="#812515"/><stop offset="1" stop-color="#511710"/></linearGradient>
+<linearGradient id="foil"><stop stop-color="#ac6f32"/><stop offset=".21" stop-color="#ffdb91"/><stop offset=".5" stop-color="#c88b40"/><stop offset=".8" stop-color="#fff0b3"/><stop offset="1" stop-color="#ac6f32"/></linearGradient>
+<pattern id="damask" width="6" height="4" patternUnits="userSpaceOnUse"><path d="M0 1h6M0 3h6" stroke="#ffb57b" stroke-width=".55" opacity=".32"/><path d="M1 0v2m3 0v2" stroke="#390e05" stroke-width="1" opacity=".52"/></pattern>
+<path id="flank" d="M2 32Q21 28 30 14L37 14 43 6Q132 1 221 6L227 14H234Q243 28 262 32 243 36 234 50H227L221 58Q132 63 43 58L37 50H30Q21 36 2 32Z"/>
+<g id="petal" fill="none" stroke="url(#foil)" stroke-width="1.4"><path d="M20 32q10-1 18-11l8-1 6-8 13-1M20 32q10 1 18 11l8 1 6 8 13 1M33 32q13-1 21-9-1 8-12 9 11 1 12 9-8-8-21-9Z"/><path d="M49 32l8-3 6 3-6 3Z" fill="#e5b86b" stroke="none"/></g>
+</defs></svg>
+<button id="launch" aria-label="逐节放映，轻点右侧继续下一节" title="每节放完停住，轻点右侧继续"><svg viewBox="0 0 264 64" preserveAspectRatio="none" aria-hidden="true">
+<use href="#flank" fill="url(#cinnabar)" stroke="#581d12" stroke-width="2"/>
+<use href="#flank" fill="url(#damask)" stroke="url(#foil)" stroke-width="1.4"/>
+<path d="M56 10Q132 6 208 10M56 54Q132 58 208 54" stroke="url(#foil)" opacity=".9"/>
+<use href="#petal"/><use href="#petal" transform="translate(264 0) scale(-1 1)"/>
+</svg><span>逐节放映</span></button>
+<footer>
+<div id="scrub" tabindex="0" role="slider" aria-label="放映时间" aria-valuemin="0" aria-valuemax="157" aria-valuenow="0"><i></i><div id="marks" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"><svg viewBox="0 0 52 18" class="shuttle">
+ <path d="M1 9Q8 7 13 3.6Q26 -.5 39 3.6Q44 7 51 9Q44 11 39 14.4Q26 18.5 13 14.4Q8 11 1 9Z" stroke="#321a0d" stroke-width="2.7" fill="#92301e"/>
+ <path d="M1 9Q8 7 13 3.6Q26 -.5 39 3.6Q44 7 51 9Q44 11 39 14.4Q26 18.5 13 14.4Q8 11 1 9Z" stroke="url(#foil)" stroke-width="1.6" fill="url(#cinnabar)"/>
+ <path d="M4 9l10-3.6L12.2 9l1.8 3.6ZM48 9L38 5.4 39.8 9 38 12.6Z" fill="#ffd990"/>
+ <path d="M14 9Q26 4 38 9Q26 14 14 9Z" fill="#591a12" stroke="#ffda91" stroke-width=".9"/>
+ <path d="M21 7v4m2-5v6m2-6v6m2-6v6m2-6v6m2-5v4" stroke="#ffe5ac" stroke-width="1.3"/>
+ </svg></div><output id="peek"></output></div>
+<div id="row">
+<button id="menu" aria-label="目录" title="目录　C"><svg viewBox="0 0 28 28"><path d="M5 6.7H21.4L24 5M7 14H23M4 21.2H19.6L22 19.7"/><path class="g" d="M7 4.6V9M10 11.9V16M6 19.1V23.4"/><path class="ink" d="m3 6.7 2.2-1.4v2.8ZM24.9 14l-2.6 1.5v-3Z"/></svg><span>目录</span></button>
+<output id="name"></output>
+<output id="clock">00:00</output><time id="total">02:37</time>
+<div id="transport">
+<button id="prev" aria-label="上一停点" title="上一停点　←"><svg viewBox="0 0 28 28"><path d="M7.2 6v16M21.7 5.7Q17.5 11 10.3 14q7.2 3 11.4 8.3Z"/><path class="g" d="M5.7 6h3m-3 16h3"/><path class="ink" d="M20.6 9.2 13 14l7.6 4.8-1.9-4.8Z"/></svg></button>
+<button id="toggle" aria-label="播放"><svg viewBox="0 0 66 44"><path class="rim" d="M1 22Q9 18 12 10h4l4-6Q33 .6 46 4l4 6h4q3 8 11 12-8 4-11 12h-4l-4 6q-13 3.4-26 0l-4-6h-4Q9 26 1 22Z"/>
+<path class="seam" d="M7 22q4.3-2.5 8-9h3l4-6q11-2 22 0l4 6h3q3.7 6.5 8 9-4.3 2.5-8 9h-3l-4 6q-11 2-22 0l-4-6h-3q-3.7-6.5-8-9Z"/>
+<path class="dot" d="M12 22l4-2 4 2-4 2ZM54 22l-4-2-4 2 4 2Z"/><path transform="translate(21 10)" fill="currentColor" stroke-width="1.45" id="symbol" d="M7 3.6Q14 9 21 12q-7 3-14 8.4Z"/></svg></button>
+<button id="next" aria-label="下一停点" title="下一停点　→"><svg viewBox="0 0 28 28"><g transform="translate(28) scale(-1 1)"><path d="M7.2 6v16M21.7 5.7Q17.5 11 10.3 14q7.2 3 11.4 8.3Z"/><path class="g" d="M5.7 6h3m-3 16h3"/><path class="ink" d="M20.6 9.2 13 14l7.6 4.8-1.9-4.8Z"/></g></svg></button>
+</div>
+<div id="extras">
+<button id="notes" title="讲解词与操作　B" aria-label="讲解词"><svg viewBox="0 0 28 28"><path d="M14 8Q10.5 5.4 3 5v16c5-.1 8.1.6 11 2q4-2 11-2V5q-6 .3-11 3v15"/><path class="g" d="M6.4 9q2.2.1 4.7 1.1m-4.7 2.4q2.3.1 4.7 1.1M17 10q1.6-.8 4.7-1.1M17 13.6q2-.8 4.7-1.1"/></svg></button>
+<button id="sound" aria-label="关闭声音" title="声音　M"><svg viewBox="0 0 28 28"><path d="M3 10.6H7Q11 8.5 14 4.5V23.5Q11 19.5 7 17.4H3ZM7 11v6"/><path class="g" d="M2 9.6v8.8"/><path id="waves" d="M18 9.7Q23.2 14 18 18.3M21 6Q30 14 21 22"/></svg></button>
+<button id="pure" aria-label="隐藏文字" title="隐藏文字　H"><svg viewBox="0 0 28 28"><path d="M4 7H24L22 10.4M4 6Q4.3 9.4 2.5 11M8 11.2H19L14 15.6V22Q14.5 26 9.7 22M3 17H24"/><path class="ink" d="M11.2 1.7q3 .3 4.4 2.8L14 6.3ZM20 16.5l2.5-2.5 3.6 3.7H20Z"/></svg></button>
+<button id="zoom" aria-label="细看" title="细看或复位　Z"><svg viewBox="0 0 28 28"><circle cx="11.5" cy="11.5" r="8"/><path d="M8 11.5h7M11.5 8v7"/><path class="ink" d="M16 18l2-2 7.2 6.5q1 2.4-2.5 2.8Z"/><path class="g" d="M17.4 20.8l3.4-3.4m-1.7 5 3.4-3.4"/></svg></button>
+<button id="full" title="全屏放映　F" aria-label="全屏放映"><svg viewBox="0 0 28 28"><path d="M4 11V4H11M17 4H24V11M24 17V24H17M11 24H4V17"/><path class="g" d="M8 10V8H10M18 8H20V10M20 18V20H18M10 20H8V18"/></svg><span>全屏</span></button>
+</div></div>
+</footer>
+</div>
+<dialog id="panel" aria-label="放映手册">
+<div id="leaf">
+<header><button id="toc">目录</button><button id="speech">讲解词</button><button id="help">操作</button><button id="exit" aria-label="关闭" title="关闭"><svg viewBox="0 0 28 28"><path d="M6 6l16 16M6 22L22 6"/><path fill="currentColor" stroke="none" d="m14 10 4 4-4 4-4-4Z"/></svg></button></header>
+<div id="pages">
+<nav id="list" aria-label="九幕与工序"></nav>
+<article id="script"><div class="captionline" id="cue"></div><h2 id="cueTitle"></h2><p id="note"></p><p id="look"></p><div id="nav"><button id="before">上一节</button><button id="visit">到此画面</button><button id="after">下一节</button></div></article>
+<article id="tips">
+<h2>放映与细看</h2>
+<p>点右侧或按 → 前进一节，再点静音快进。点左侧或按 ← 倒放一节。翻页笔同样适用。点中央或按空格暂停、继续，尾声可回到开头。</p>
+<p>轻点底部中央或按 Tab 唤回工具。拖动小梭浏览，点菱纹到达停点。按数字键 1 至 9 选幕。F 进入全屏，长按中央或再按 F 退出。H 隐藏文字，M 开关声音，C 目录，B 讲解词。</p>
+<p>拖动画面变换视角，滚轮或 Z 放大细看，R 归位。可在「回梭」处观察彩纬如何折回。播放时视角自动复位。</p>
+<p>本片按《人民周刊》所述十一道工序讲述苏州缂丝。丝径、间距及机械运动为放大示意。若设备无法运行立体画面，会自动改用逐格分镜。</p>
+<div id="op"><button id="detailBtn">放大细看</button><button id="rawBtn">隐藏文字</button></div><button id="quality">画质自动调节</button>
+</article>
+</div>
+</div>
+</dialog>
+<audio id="score" preload="auto" playsinline src="data:audio/mpeg;base64,@@AUDIO@@"></audio>
+<script id="modelcode">
+'use strict';
+@@MODELS@@
+</script>
+<script>
+'use strict';
+const DATA=@@DATA@@,SLIDES=@@STILLS@@,CONTACTS=@@STRIPS@@;
+@@JS@@
+</script>
+<!-- @@OFL@@ -->
+</body></html>

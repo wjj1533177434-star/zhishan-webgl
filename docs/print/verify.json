@@ -1,0 +1,70 @@
+{
+  "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "sha256": "183e49ae0cbe6cf814b034482eca6ede6ef59550d3dc030dd1b6c2602875999d",
+  "master": {
+    "sha256": "3d2dd2687c404be52fa98ff66ce32e21c8bc86fe8219d8c19e48331cef918eb6",
+    "streams": [
+      "Duration: 00:02:37.00, start: 0.000000, bitrate: 20157 kb/s",
+      "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 19894 kb/s, 50 fps, 50 tbr, 50k tbn (default)",
+      "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 252 kb/s (default)"
+    ],
+    "seconds": 157,
+    "frames": 7850,
+    "audioFramesInclPadding": 6923700,
+    "samplePeakDbFS": -2.929,
+    "zeroLagStereoCorrelationWithPCM": 0.99999,
+    "dupFrames": 0,
+    "dropped": 0,
+    "end": "end"
+  },
+  "study": {
+    "sha256": "6e6cbad2635baaf7a8d6530a50b5ab7e9adb3e31103ec34f7629e553022b94b3",
+    "streams": [
+      "Duration: 00:00:15.00, start: 0.000000, bitrate: 20356 kb/s",
+      "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 20092 kb/s, 50 fps, 50 tbr, 50k tbn (default)",
+      "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 253 kb/s (default)"
+    ],
+    "seconds": 15,
+    "frames": 750,
+    "audioFramesInclPadding": 661500,
+    "samplePeakDbFS": -3.837,
+    "zeroLagStereoCorrelationWithPCM": 0.999976,
+    "dupFrames": 0,
+    "dropped": 0,
+    "end": "end"
+  },
+  "studyPixels": "MD5=67aec2fa8c42f836ac09c93a4f03ea25",
+  "flight": {
+    "sha256": "e3c15dfaf071ca63bd9c66704063e21aa57eca4d3b788f3ae0cea07290114441",
+    "streams": [
+      "Duration: 00:00:12.00, start: 0.000000, bitrate: 18332 kb/s",
+      "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080, 18071 kb/s, 50 fps, 50 tbr, 50k tbn (default)",
+      "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 250 kb/s (default)"
+    ],
+    "seconds": 12,
+    "frames": 600,
+    "audioFramesInclPadding": 529200,
+    "samplePeakDbFS": -3.688,
+    "zeroLagStereoCorrelationWithPCM": 0.999987,
+    "dupFrames": 0,
+    "dropped": 0,
+    "end": "end"
+  },
+  "flightPixels": "MD5=43d90cd253b906a694e3e089be055c73",
+  "sameDecodedPixels": true,
+  "stills": [
+    {
+      "file": "织山_梭眼出线.png",
+      "second": 104.76,
+      "frameZeroBased": 5238,
+      "sha256": "3d727fb10c1acd14cdd23912b2405ee9c2c0177435ebbf2b410c3d59629339d8"
+    },
+    {
+      "file": "织山_单纬同框.png",
+      "second": 107.98,
+      "frameZeroBased": 5399,
+      "sha256": "397c661406445f1aff67315ffeec870734cbf394485a3e3e4d798ac01f674f32"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,765 @@
+[
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.5142392344488598,
+    "second": 18.392377722477637,
+    "sample": 811104
+  },
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.5592261956430682,
+    "second": 18.911707202503578,
+    "sample": 834006
+  },
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.6244578657825419,
+    "second": 19.664741602593665,
+    "sample": 867215
+  },
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.6858455629863875,
+    "second": 20.373401179114857,
+    "sample": 898467
+  },
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.7233054107919725,
+    "second": 20.80583766218253,
+    "sample": 917537
+  },
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.7914782181584905,
+    "second": 21.592824550421614,
+    "sample": 952244
+  },
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.865622556393637,
+    "second": 22.448746791008148,
+    "sample": 989990
+  },
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.9060128343828822,
+    "second": 22.915012160115992,
+    "sample": 1010552
+  },
+  {
+    "event": "reel",
+    "shot": 2,
+    "motion": 0.9437411093812531,
+    "second": 23.350547366697185,
+    "sample": 1029759
+  },
+  {
+    "event": "immerse",
+    "shot": 2,
+    "motion": 0.24768654787447672,
+    "second": 15.31529350866296,
+    "sample": 675404
+  },
+  {
+    "event": "surface",
+    "shot": 2,
+    "motion": 0.4097451370227093,
+    "second": 17.186097861790156,
+    "sample": 757907
+  },
+  {
+    "event": "guide",
+    "shot": 2,
+    "motion": 0.6104404179570064,
+    "second": 19.502924184895683,
+    "sample": 860079
+  },
+  {
+    "event": "lay",
+    "shot": 2,
+    "motion": 0.7914782181584905,
+    "second": 21.592824550421614,
+    "sample": 952244
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.6508138843926229,
+    "second": 31.569944786388735,
+    "sample": 1392235
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.6788341601356485,
+    "second": 31.845187955012474,
+    "sample": 1404373
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.696467507662327,
+    "second": 32.01840032776704,
+    "sample": 1412011
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.7011872517557083,
+    "second": 32.064762373996324,
+    "sample": 1414056
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.7128805591542187,
+    "second": 32.17962573257189,
+    "sample": 1419121
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.7464022764707297,
+    "second": 32.50890956177198,
+    "sample": 1433643
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.7699047617533464,
+    "second": 32.739774474703125,
+    "sample": 1443824
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.7710668072146114,
+    "second": 32.751189247269124,
+    "sample": 1444327
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.7954062830392358,
+    "second": 32.990275918294415,
+    "sample": 1454871
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.8196759447400278,
+    "second": 33.228676805181294,
+    "sample": 1465385
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.8458077016254707,
+    "second": 33.485369053067,
+    "sample": 1476705
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.8612658197050125,
+    "second": 33.637214146962336,
+    "sample": 1483401
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.8939139455635828,
+    "second": 33.95791668727107,
+    "sample": 1497544
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.9015286281237405,
+    "second": 34.032715714059506,
+    "sample": 1500843
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.9368409581729181,
+    "second": 34.379588732132575,
+    "sample": 1516140
+  },
+  {
+    "event": "water",
+    "shot": 3,
+    "motion": 0.962542327981653,
+    "second": 34.63205328776378,
+    "sample": 1527274
+  },
+  {
+    "event": "shuttle-enter",
+    "shot": 4,
+    "motion": 0.121,
+    "second": 37.278562,
+    "sample": 1643985
+  },
+  {
+    "event": "shuttle-clear",
+    "shot": 4,
+    "motion": 0.462,
+    "second": 40.661964,
+    "sample": 1793193
+  },
+  {
+    "event": "shuttle-rest",
+    "shot": 4,
+    "motion": 0.724,
+    "second": 43.261528,
+    "sample": 1907833
+  },
+  {
+    "event": "treadle",
+    "shot": 4,
+    "motion": 0.699,
+    "second": 43.013478,
+    "sample": 1896894
+  },
+  {
+    "event": "treadle",
+    "shot": 4,
+    "motion": 0.924,
+    "second": 45.245928,
+    "sample": 1995345
+  },
+  {
+    "event": "brass",
+    "shot": 9,
+    "motion": 0.22636554621848795,
+    "second": 47.581,
+    "sample": 2098322
+  },
+  {
+    "event": "wind",
+    "shot": 9,
+    "motion": 0.5418833539359879,
+    "second": 49.38323771768236,
+    "sample": 2177801
+  },
+  {
+    "event": "wind",
+    "shot": 9,
+    "motion": 0.6412497136228281,
+    "second": 49.950818364213596,
+    "sample": 2202831
+  },
+  {
+    "event": "wind",
+    "shot": 9,
+    "motion": 0.7364702199565005,
+    "second": 50.49471789639153,
+    "sample": 2226817
+  },
+  {
+    "event": "wind",
+    "shot": 9,
+    "motion": 0.8540582569037476,
+    "second": 51.166380763434205,
+    "sample": 2256437
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.2310957679656296,
+    "second": 53.60801902661968,
+    "sample": 2364114
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.26112136384720863,
+    "second": 53.779525230295256,
+    "sample": 2371677
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.28614231276686125,
+    "second": 53.92244489052431,
+    "sample": 2377980
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.30829729847945553,
+    "second": 54.048994168914646,
+    "sample": 2383561
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.3285560418054296,
+    "second": 54.164712110792614,
+    "sample": 2388664
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.34745722269963764,
+    "second": 54.27267565606033,
+    "sample": 2393425
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.3653379093656426,
+    "second": 54.37481013829655,
+    "sample": 2397929
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.38242661897336894,
+    "second": 54.47242084757588,
+    "sample": 2402234
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.3988876686930969,
+    "second": 54.56644636357497,
+    "sample": 2406380
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.4148447849806925,
+    "second": 54.657593411809714,
+    "sample": 2410400
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.43039474327337085,
+    "second": 54.74641477357749,
+    "sample": 2414317
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.44561576970352695,
+    "second": 54.83335727654654,
+    "sample": 2418151
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.460572997651703,
+    "second": 54.91879296258653,
+    "sample": 2421919
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.4753221793541645,
+    "second": 55.003040288470984,
+    "sample": 2425634
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.4899123220907248,
+    "second": 55.08637918378222,
+    "sample": 2429309
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.5043876437659924,
+    "second": 55.169062221191346,
+    "sample": 2432956
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.5187890933397107,
+    "second": 55.251323301156425,
+    "sample": 2436583
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.5331555976373872,
+    "second": 55.33338477370476,
+    "sample": 2440202
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.5475251485417258,
+    "second": 55.415463648470336,
+    "sample": 2443822
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.5619358188986088,
+    "second": 55.49777739754885,
+    "sample": 2447452
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.5764267845329787,
+    "second": 55.58054979325237,
+    "sample": 2451102
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.5910394306944031,
+    "second": 55.66401722812643,
+    "sample": 2454783
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.6058186342771652,
+    "second": 55.748436038991166,
+    "sample": 2458506
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.6208143417212224,
+    "second": 55.834091519911624,
+    "sample": 2462283
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.636083614642981,
+    "second": 55.92130960684071,
+    "sample": 2466130
+  },
+  {
+    "event": "reed",
+    "shot": 10,
+    "motion": 0.6516934072000206,
+    "second": 56.01047274192652,
+    "sample": 2470062
+  },
+  {
+    "event": "knot",
+    "shot": 11,
+    "motion": 0.6338445681038787,
+    "second": 61.90852017300936,
+    "sample": 2730166
+  },
+  {
+    "event": "knot",
+    "shot": 11,
+    "motion": 0.6694807954673454,
+    "second": 62.11207430370948,
+    "sample": 2739142
+  },
+  {
+    "event": "knot",
+    "shot": 11,
+    "motion": 0.7063060106205195,
+    "second": 62.32241993266441,
+    "sample": 2748419
+  },
+  {
+    "event": "knot",
+    "shot": 11,
+    "motion": 0.7454264040252969,
+    "second": 62.5458756197925,
+    "sample": 2758273
+  },
+  {
+    "event": "knot",
+    "shot": 11,
+    "motion": 0.7887425810257023,
+    "second": 62.79329762281881,
+    "sample": 2769184
+  },
+  {
+    "event": "knot",
+    "shot": 11,
+    "motion": 0.8406831381994914,
+    "second": 63.08998208539549,
+    "sample": 2782268
+  },
+  {
+    "event": "knot",
+    "shot": 11,
+    "motion": 0.9243401112639664,
+    "second": 63.56783071553978,
+    "sample": 2803341
+  },
+  {
+    "event": "lease rod",
+    "shot": 12,
+    "motion": 0.607,
+    "second": 67.755184,
+    "sample": 2988004
+  },
+  {
+    "event": "lease rod",
+    "shot": 12,
+    "motion": 0.956,
+    "second": 69.748672,
+    "sample": 3075916
+  },
+  {
+    "event": "heddle",
+    "shot": 13,
+    "motion": 0.432,
+    "second": 72.755584,
+    "sample": 3208521
+  },
+  {
+    "event": "heddle",
+    "shot": 13,
+    "motion": 0.681,
+    "second": 74.17787200000001,
+    "sample": 3271244
+  },
+  {
+    "event": "heddle",
+    "shot": 13,
+    "motion": 0.955,
+    "second": 75.74296,
+    "sample": 3340265
+  },
+  {
+    "event": "foundation",
+    "shot": 14,
+    "motion": 0.400584314014003,
+    "second": 78.57613760164799,
+    "sample": 3465208
+  },
+  {
+    "event": "foundation",
+    "shot": 14,
+    "motion": 0.4960614678997308,
+    "second": 79.12150310464327,
+    "sample": 3489258
+  },
+  {
+    "event": "foundation",
+    "shot": 14,
+    "motion": 0.5805,
+    "second": 79.603816,
+    "sample": 3510528
+  },
+  {
+    "event": "foundation",
+    "shot": 14,
+    "motion": 0.6649385321002691,
+    "second": 80.08612889535674,
+    "sample": 3531798
+  },
+  {
+    "event": "foundation",
+    "shot": 14,
+    "motion": 0.760415685985997,
+    "second": 80.63149439835202,
+    "sample": 3555849
+  },
+  {
+    "event": "foundation",
+    "shot": 14,
+    "motion": 0.954,
+    "second": 81.737248,
+    "sample": 3604613
+  },
+  {
+    "event": "unfurl",
+    "shot": 5,
+    "motion": 0.169,
+    "second": 84.639923,
+    "sample": 3732621
+  },
+  {
+    "event": "through-warp",
+    "shot": 5,
+    "motion": 0.311,
+    "second": 86.410237,
+    "sample": 3810691
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.41198,
+    "second": 87.66915466,
+    "sample": 3866210
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.49494000000000005,
+    "second": 88.70341698,
+    "sample": 3911821
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.5675300000000001,
+    "second": 89.60839651,
+    "sample": 3951730
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.6004700000000001,
+    "second": 90.01905949,
+    "sample": 3969841
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.66025,
+    "second": 90.76433675,
+    "sample": 4002707
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.69197,
+    "second": 91.15978999,
+    "sample": 4020147
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.7304,
+    "second": 91.6388968,
+    "sample": 4041275
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.77676,
+    "second": 92.21686692,
+    "sample": 4066764
+  },
+  {
+    "event": "brush",
+    "shot": 5,
+    "motion": 0.87253,
+    "second": 93.41083151,
+    "sample": 4119418
+  },
+  {
+    "event": "bobbin",
+    "shot": 15,
+    "motion": 0.913,
+    "second": 101.420232,
+    "sample": 4472632
+  },
+  {
+    "event": "return",
+    "shot": 6,
+    "motion": 0.442,
+    "second": 109.30797,
+    "sample": 4820481
+  },
+  {
+    "event": "return",
+    "shot": 6,
+    "motion": 0.526,
+    "second": 110.46591000000001,
+    "sample": 4871547
+  },
+  {
+    "event": "return",
+    "shot": 6,
+    "motion": 0.559,
+    "second": 110.920815,
+    "sample": 4891608
+  },
+  {
+    "event": "return",
+    "shot": 6,
+    "motion": 0.617,
+    "second": 111.720345,
+    "sample": 4926867
+  },
+  {
+    "event": "return",
+    "shot": 6,
+    "motion": 0.715,
+    "second": 113.071275,
+    "sample": 4986443
+  },
+  {
+    "event": "return",
+    "shot": 6,
+    "motion": 0.979,
+    "second": 116.710515,
+    "sample": 5146934
+  },
+  {
+    "event": "press",
+    "shot": 7,
+    "motion": 0.176,
+    "second": 119.98428,
+    "sample": 5291307
+  },
+  {
+    "event": "press",
+    "shot": 7,
+    "motion": 0.298,
+    "second": 121.46719,
+    "sample": 5356703
+  },
+  {
+    "event": "press",
+    "shot": 7,
+    "motion": 0.397,
+    "second": 122.670535,
+    "sample": 5409771
+  },
+  {
+    "event": "press",
+    "shot": 7,
+    "motion": 0.496,
+    "second": 123.87388,
+    "sample": 5462838
+  },
+  {
+    "event": "press",
+    "shot": 7,
+    "motion": 0.618,
+    "second": 125.35679,
+    "sample": 5528234
+  },
+  {
+    "event": "press",
+    "shot": 7,
+    "motion": 0.846,
+    "second": 128.12813,
+    "sample": 5650451
+  },
+  {
+    "event": "snip",
+    "shot": 16,
+    "motion": 0.514,
+    "second": 133.761296,
+    "sample": 5898873
+  },
+  {
+    "event": "frame",
+    "shot": 17,
+    "motion": 0.834,
+    "second": 142.893776,
+    "sample": 6301616
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "name": "zhishan-kesi",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "scripts": {
+    "build": "python tools/build.py",
+    "test": "python tools/qa.py",
+    "proof": "node tests/gauge.cjs",
+    "film": "node tools/reel.cjs && python tools/master.py && python tools/verify.py"
+  }
+}
