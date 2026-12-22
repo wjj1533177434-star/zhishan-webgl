@@ -1,6 +1,6 @@
 # 织山 · 用代码织一幅山水画
 
-**[下载离线体验版（约 14 MB）](downloads/zhishan-viewer.zip?raw=true)**　·　[阅读制作过程](docs/process.md)　·　[下载 MITNC-1.0 技术包](downloads/zhishan-engine-mitnc.zip?raw=true)
+**[下载离线体验版（约 14 MB）](downloads/zhishan-viewer.zip?raw=true)**　·　[阅读创作提示词](prompts/README.md)　·　[阅读制作过程](docs/process.md)　·　[下载 MITNC-1.0 技术包](downloads/zhishan-engine-mitnc.zip?raw=true)
 
 从 B 站来的朋友，下载体验版后先解压，再用电脑上的 Edge 或 Chrome 打开 `织山_典藏版.html`。按 **→** 从第一节开始，按 **C** 跳到感兴趣的工序。无需安装开发工具，断网也能播放。作品仅供个人非商业学习，详见[授权范围](LICENSE.md)。
 
